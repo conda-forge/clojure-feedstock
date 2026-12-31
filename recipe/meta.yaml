@@ -1,5 +1,5 @@
 {% set name = "clojure" %}
-{% set version = "1.12.8.1691" %}
+{% set version = "1.12.8.1698" %}
 
 {% set tools_build = version.split('.')[-1] %}
 {% set src_version = version.split('.')[:3] | join('.') %}
@@ -11,9 +11,9 @@ package:
 source:
   - folder: clojure-tools
     url: https://github.com/clojure/brew-install/releases/download/{{ version }}/clojure-tools-{{ version }}.tar.gz  # [unix]
-    sha256: 73ca623357c1c55f1859b6e57bda9470d54589e406a82cbea378f3b1605c6316  # [unix]
+    sha256: b308485e4883ef6b0fdaf3672c5e4232bdefabca8a39acb4ebeccaa4d20ead6b  # [unix]
     url: https://github.com/clojure/brew-install/releases/download/{{ version }}/clojure-tools.zip  # [win]
-    sha256: 087ddda076ef59f39d41658eacc50507108515ae7fbd33f6768805cb42176822  # [win]
+    sha256: 5d6d8cff37c64254fb45369bb48ff031d559cbcaefdb882e0d23cf51a3fb7c13  # [win]
   - folder: clojure-src
     url: https://github.com/clojure/clojure/archive/refs/tags/clojure-{{ src_version }}.tar.gz
     sha256: cfa604b1c9b5edc01a598e71a9294cbb0e16d45e4e4324d9a12726f6e6b8f400
@@ -21,7 +21,7 @@ source:
       - patches/win-update-process.clj-test.patch  # [win]
   - folder: clojure-tools-src
     url: https://github.com/clojure/brew-install/archive/refs/tags/{{ version }}.tar.gz
-    sha256: a8dca1d4fb8f9263bec197349fa66d6f140bce7892c99ca62021eb4672c454dc
+    sha256: b9eab7a17ae04faf2b476294d0e8d693bafbb63df0c70ce15925da2fc24617a9
     patches:
       - patches/unix-local-repository.patch  # [unix]
       - patches/win-local-repository.patch  # [win]
